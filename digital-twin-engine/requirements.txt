@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+numpy
+scipy
+networkx
+pandas
+supabase
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+pytest
+openai
